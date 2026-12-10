@@ -1,0 +1,6 @@
+{
+  "name": "Flyrides EV",
+  "description": "Electric scooter showroom and service centre in Kamla Nagar, Agra. Book a test ride, explore range and savings tools, play EV mini-games, or schedule service.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
